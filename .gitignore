@@ -1,5 +1,0 @@
-# Local dependencies and generated files
-/node_modules/
-/_site/
-.DS_Store
-*.log
